@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Vibe Coding Meets Supply Chain Attacks: Prevention Beats the Cure"
+title: "Vibe Coding Meets Supply Chain Attacks: Threat Model Your Agents"
 categories: cyber
 ---
 
