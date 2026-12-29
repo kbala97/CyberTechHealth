@@ -1,7 +1,6 @@
 ---
 layout: single
-title: "Book Review: Risk Up Front by Adam Josephs and Brad Rubenstein"
-categories: cyber
+title:  "Risk Up Front by Adam Josephs and Brad Rubenstein"
 ---
 
 A few decades ago, my entire team was coached by Adam Josephs while we built a breakthrough product. The habits he taught us have stayed with me through every engineering organization I have led since. So I was glad to see him and Brad Rubenstein put the method into a book: *Risk Up Front: Managing Projects in a Complex World*.
