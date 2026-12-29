@@ -21,4 +21,4 @@ Reading it as a CTO in cybersecurity, I kept seeing threat modeling in every cha
 
 If you lead teams that ship complex products, read this book. It is the most practical guide I know to replacing late crises with early, honest conversations.
 
-[Risk Up Front: Managing Projects in a Complex World](https://scribemedia.com/published-books/risk-up-front-managing-projects-in-a-complex-world)
+[Risk Up Front: Managing Projects in a Complex World](https://www.amazon.com/Risk-Up-Front-Managing-Projects/dp/1544510861)
